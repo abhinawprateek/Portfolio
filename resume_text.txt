@@ -1,0 +1,57 @@
+Abhinaw Singh  
+LinkedIn: http://www.linkedin.com/in/abhinaw -singh    Email:  abhinavsingh78841@gmail.com  
+Github:   https://github.com/abhinawprateek/   Mobile:  +91 8417045046  
+SKILLS  
+Languages : C++,  Python,  C, Java, JavaScript , SQL  
+Frameworks : React .js, Node.js, Next.js, Tailwind CSS, Express.js, Socket.io  
+Tools /Platforms : MongoDB , MS SQL  Server , Git , AWS, Kubernetes  
+Soft Skills : Problem -Solving,  Team  Player,  Project  Management,  Adaptability  
+PROJECTS  
+Artfolio  | React , Node.js , Express , MongoDB  |                                                                                                                         Jul’ 25 
+• Developed a full -stack artist portfolio platform using React, Node.js, Express, and MongoDB, 
+enabling users to showcase projects and manage profiles.  
+• Implemented secure authentication (JWT, HTTP -only cookies), password reset via email, and 
+protected API routes to ensure user data security.  
+• Built dynamic features like project CRUD, image uploads (Cloudinary), and public portfolio pages 
+with responsive UI and smooth user experience.   
+Online Mentor Platform  | PHP, MySQL, HTML, Tailwind CSS  |     May’ 25 
+• Built a full -stack mentor –mentee platform using PHP, MySQL, and Tailwind, featuring goal 
+tracking, mentor search, session scheduling, and real -time messaging with file sharing.   
+• Developed comprehensive mentor tools including analytics dashboards, earnings tracking, resource 
+management, and session control, enabling seamless mentor –mentee collaboration.   
+• Implemented strong security practices (bcrypt  hashing, CSRF/XSS protection, prepared statements, 
+secure uploads) and optimized deployment with structured database design and clean project 
+architecture.  
+Personal Expense Tracker | Java, MySQL |      Jan’  24 
+• Developed a full -stack Personal Expense Tracker with category -wise expense logging, monthly summaries, 
+and visual charts for spending insights, improving user financial awareness.  
+• Implemented features like budget setting, expense filtering, recurring expense management, and secure 
+user authentication, ensuring smooth and personalized money tracking.  
+• Designed an optimized database structure with prepared statements, input validation, and session 
+security, ensuring accurate calculations, safe data storage, and fast performance.  
+TRAINING  
+Java Maestro (Lovely Professional University )       Jun’  25 – Jul’ 25 
+      Hands -On Training on Developing GUI Applications  
+ 
+• Completed hands -on training in Java Swing GUI development , building interactive desktop applications 
+using event -driven programming and component -based design.  
+• Designed and implemented user interfaces  with Swing components such as JFrame, JPanel, JTable, JButton, and 
+Layout Managers to create responsive and intuitive application workflows.  
+• Developed mini -projects involving form handling, input validation, file operations, and dynamic UI updates, 
+strengthening practical application development skills.  
+ 
+CERTIFICATES  
+Cloud Computing  | NPTEL        Sep’ 25 
+Java Maestro | LPU       Jul’ 25 
+Machine Learning course with Python  | Infosys      Feb’ 24 
+ 
+EDUCATION  
+Lovely  Professional  University       Phagwara,  Punjab  
+Bachelor  of Technology      Aug’  23 – Present  
+Computer  Science  and Engineering;  CGPA:  7.44 
+Sant Atulanand Residential Academy                                                                                              Varanasi, Uttar Pradesh  
+Intermediate        Apr’ 21 – Mar’ 22 
+PCM;  Percentage:  81 
+Sant Atulanand  Residential Academy                                                                                              Varanasi, Uttar Pradesh  
+Matriculation       Apr’ 19 – Mar’ 20 
+Percentage:  91 
